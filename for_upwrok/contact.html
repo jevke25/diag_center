@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us | Radiance Diagnostic Imaging Center</title>
+  <meta name="description" content="Get in touch with Radiance Diagnostics. Call, email, or visit us. View our hours and map for directions." />
+  <link rel="canonical" href="https://www.radiancediagnostics.com/contact" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <!-- Google Analytics (placeholder) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config','GA_MEASUREMENT_ID');</script>
+  <!-- Facebook Pixel (placeholder) -->
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod? n.callMethod.apply(n,arguments):n.queue.push(arguments)}; if(!f._fbq)f._fbq=n; n.push=n; n.loaded=!0; n.version='2.0'; n.queue=[]; t=b.createElement(e); t.async=!0; t.src=v; s=b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init','FB_PIXEL_ID'); fbq('track','PageView');</script>
+  <noscript><img alt="facebook pixel" height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=FB_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
+</head>
+<body>
+  <header class="header" role="banner">
+    <div class="container navbar">
+      <a class="brand" href="./index.html" aria-label="Radiance Diagnostics Home">
+        <span class="brand-logo" aria-hidden="true"></span>
+        Radiance Diagnostics
+      </a>
+      <nav aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="./index.html">Home</a>
+          <a href="./about.html">About</a>
+          <a href="./services.html">Services</a>
+          <a href="./patient-info.html">Patient Info</a>
+          <a href="./contact.html">Contact</a>
+          <a href="./blog.html">Blog</a>
+        </div>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="./patient-info.html#intake-form">Book Appointment</a>
+      <button id="menu-toggle" class="hamburger" aria-label="Open menu"><span></span></button>
+    </div>
+    <div id="mobile-menu" class="container mobile-menu" aria-label="Mobile menu">
+      <a href="./index.html">Home</a>
+      <a href="./about.html">About</a>
+      <a href="./services.html">Services</a>
+      <a href="./patient-info.html">Patient Info</a>
+      <a href="./contact.html">Contact</a>
+      <a href="./blog.html">Blog</a>
+      <a class="btn btn-primary" href="./patient-info.html#intake-form">Book Appointment</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="reveal">Contact Us</h1>
+        <div class="contact-grid">
+          <div class="map-embed reveal" aria-label="Map and address">
+            <iframe title="Map to Radiance Diagnostics" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=New%20York%20NY&output=embed"></iframe>
+          </div>
+          <div class="card reveal">
+            <h2>Get in touch</h2>
+            <p><strong>Address:</strong> 123 Wellness Ave, New City, NY 10001</p>
+            <p><strong>Phone:</strong> <a href="tel:+15551234567">(555) 123-4567</a></p>
+            <p><strong>Email:</strong> <a href="mailto:care@radiancediagnostics.com">care@radiancediagnostics.com</a></p>
+            <h3>Hours</h3>
+            <p>Mon–Fri: 8:00 AM – 7:00 PM</p>
+            <p>Saturday: 9:00 AM – 2:00 PM</p>
+
+            <form id="contact-form" class="form" aria-label="Contact form">
+              <div class="input">
+                <label for="c-name">Name</label>
+                <input id="c-name" name="name" type="text" placeholder="Jane Doe" required autocomplete="name" />
+              </div>
+              <div class="input">
+                <label for="c-email">Email</label>
+                <input id="c-email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" />
+              </div>
+              <div class="input">
+                <label for="c-message">Message</label>
+                <textarea id="c-message" name="message" rows="4" placeholder="How can we help?" required autocomplete="off"></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">Send Message</button>
+              <div id="contact-success" class="alert-success" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <h3>Radiance Diagnostics</h3>
+        <p>123 Wellness Ave, New City, NY 10001</p>
+        <p><strong>Phone:</strong> <a href="tel:+15551234567">(555) 123-4567</a></p>
+        <p><strong>Email:</strong> <a href="mailto:care@radiancediagnostics.com">care@radiancediagnostics.com</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Mon–Fri: 8:00 AM – 7:00 PM</p>
+        <p>Saturday: 9:00 AM – 2:00 PM</p>
+        <p>Sunday: Closed</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <p><a href="./services.html">Services</a></p>
+        <p><a href="./patient-info.html#faq">Patient FAQ</a></p>
+        <p><a href="#">Privacy Policy</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Radiance Diagnostic Imaging Center. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html> 

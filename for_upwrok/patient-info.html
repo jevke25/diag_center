@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Patient Information & Intake Form | Radiance Diagnostics</title>
+  <meta name="description" content="Complete your patient intake form online. View FAQs and accepted insurance plans at Radiance Diagnostic Imaging Center." />
+  <link rel="canonical" href="https://www.radiancediagnostics.com/patient-info" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <!-- Google Analytics (placeholder) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config','GA_MEASUREMENT_ID');</script>
+  <!-- Facebook Pixel (placeholder) -->
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod? n.callMethod.apply(n,arguments):n.queue.push(arguments)}; if(!f._fbq)f._fbq=n; n.push=n; n.loaded=!0; n.version='2.0'; n.queue=[]; t=b.createElement(e); t.async=!0; t.src=v; s=b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init','FB_PIXEL_ID'); fbq('track','PageView');</script>
+  <noscript><img alt="facebook pixel" height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=FB_PIXEL_ID&ev=PageView&noscript=1"/></noscript>
+
+  <!-- FAQ Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do I need a referral?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Most exams require a referral from your physician. Contact us and we will help you verify."}
+      },
+      {
+        "@type": "Question",
+        "name": "How long will my visit take?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Most appointments take 30–60 minutes depending on the exam."}
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="header" role="banner">
+    <div class="container navbar">
+      <a class="brand" href="./index.html" aria-label="Radiance Diagnostics Home">
+        <span class="brand-logo" aria-hidden="true"></span>
+        Radiance Diagnostics
+      </a>
+      <nav aria-label="Main navigation">
+        <div class="nav-links">
+          <a href="./index.html">Home</a>
+          <a href="./about.html">About</a>
+          <a href="./services.html">Services</a>
+          <a href="./patient-info.html">Patient Info</a>
+          <a href="./contact.html">Contact</a>
+          <a href="./blog.html">Blog</a>
+        </div>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="#intake-form">Book Appointment</a>
+      <button id="menu-toggle" class="hamburger" aria-label="Open menu"><span></span></button>
+    </div>
+    <div id="mobile-menu" class="container mobile-menu" aria-label="Mobile menu">
+      <a href="./index.html">Home</a>
+      <a href="./about.html">About</a>
+      <a href="./services.html">Services</a>
+      <a href="./patient-info.html">Patient Info</a>
+      <a href="./contact.html">Contact</a>
+      <a href="./blog.html">Blog</a>
+      <a class="btn btn-primary" href="#intake-form">Book Appointment</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="reveal">Patient Intake Form</h1>
+        <p class="reveal">Complete the secure form below and our scheduling team will contact you to confirm your appointment.</p>
+
+        <form id="intake-form" class="form card reveal" aria-label="Patient intake form">
+          <div class="input-row">
+            <div class="input">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" name="fullName" type="text" placeholder="Jane Doe" required autocomplete="name" />
+            </div>
+            <div class="input">
+              <label for="dob">Date of Birth</label>
+              <input id="dob" name="dob" type="date" required autocomplete="bday" />
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="input">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="(555) 123-4567" required inputmode="tel" autocomplete="tel" />
+            </div>
+            <div class="input">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" />
+            </div>
+          </div>
+
+          <div class="input">
+            <label for="reason">Reason for Visit</label>
+            <textarea id="reason" name="reason" rows="3" placeholder="e.g., MRI for knee pain" required autocomplete="off"></textarea>
+          </div>
+
+          <div class="input-row">
+            <div class="input">
+              <label for="insurance">Insurance Provider</label>
+              <input id="insurance" name="insurance" type="text" placeholder="e.g., BlueCross BlueShield" autocomplete="organization" />
+              <span class="help">We accept most major plans</span>
+            </div>
+            <div class="input">
+              <label for="insuranceId">Insurance Member ID</label>
+              <input id="insuranceId" name="insuranceId" type="text" placeholder="Member ID" autocomplete="off" />
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="input">
+              <label for="preferredDate">Preferred Date</label>
+              <input id="preferredDate" name="preferredDate" type="date" required autocomplete="off" />
+            </div>
+            <div class="input">
+              <label for="preferredTime">Preferred Time</label>
+              <input id="preferredTime" name="preferredTime" type="time" required autocomplete="off" />
+            </div>
+          </div>
+
+          <div class="input">
+            <label>
+              <input type="checkbox" name="consent" required /> I consent to be contacted regarding my appointment.
+            </label>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Submit Request</button>
+          <div id="intake-success" class="alert-success" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <h2 class="reveal">Frequently Asked Questions</h2>
+        <div class="faq">
+          <details class="reveal">
+            <summary>Do I need a referral?</summary>
+            <p>Most exams require a referral from your physician. If you are unsure, call us and we will help verify.</p>
+          </details>
+          <details class="reveal">
+            <summary>How soon will I get my results?</summary>
+            <p>Reports are typically available within 24–48 hours. We send results directly to your provider.</p>
+          </details>
+          <details class="reveal">
+            <summary>Is MRI safe if I am claustrophobic?</summary>
+            <p>Yes. We offer calming techniques, music, and breaks if needed. Speak with your provider about medication options.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="reveal">Accepted Insurance</h2>
+        <div class="partners">
+          <div class="partner reveal"><img alt="BlueCross BlueShield" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Blue_Cross_Blue_Shield_logo.svg/512px-Blue_Cross_Blue_Shield_logo.svg.png" height="36" /></div>
+          <div class="partner reveal"><img alt="UnitedHealthcare" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Unitedhealth_Group_logo.svg/512px-Unitedhealth_Group_logo.svg.png" height="36" /></div>
+          <div class="partner reveal"><img alt="Aetna" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Aetna_logo.svg/512px-Aetna_logo.svg.png" height="36" /></div>
+          <div class="partner reveal"><img alt="Cigna" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Cigna_logo.svg/512px-Cigna_logo.svg.png" height="36" /></div>
+          <div class="partner reveal"><img alt="Medicare" loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Medicare.svg/512px-Medicare.svg.png" height="36" /></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <h3>Radiance Diagnostics</h3>
+        <p>123 Wellness Ave, New City, NY 10001</p>
+        <p><strong>Phone:</strong> <a href="tel:+15551234567">(555) 123-4567</a></p>
+        <p><strong>Email:</strong> <a href="mailto:care@radiancediagnostics.com">care@radiancediagnostics.com</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Mon–Fri: 8:00 AM – 7:00 PM</p>
+        <p>Saturday: 9:00 AM – 2:00 PM</p>
+        <p>Sunday: Closed</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <p><a href="./services.html">Services</a></p>
+        <p><a href="#faq">Patient FAQ</a></p>
+        <p><a href="./contact.html">Get Directions</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Radiance Diagnostic Imaging Center. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html> 
